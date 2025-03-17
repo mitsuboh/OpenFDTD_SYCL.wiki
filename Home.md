@@ -4,8 +4,8 @@
 インテルのTiber Clusterを用いて性能評価を行った結果を図1.1に示します。
 
 ![](./ofdtd_res1.png?raw=true)
-<div style="text-align: center;">図1.1 Benchmark の実行時間の比較</div>
-
+<div align="center">図1.1 Benchmark の実行時間の比較</div>
+<br>
 オリジナルのパッケージ含まれているdata/benchmark内の5つのbenchmark、 benchmark100 ~ benchmark500のsolve実行時間をインテルGPU、MAX1100とMAX1550で実行した結果、SYCL1100、SYCL1550を前報告でのSYCL_Oと比較して示しています。前回と同様の性能が得られていることが分かります。
 
 
@@ -22,8 +22,8 @@ This repository contains the SYCL version of the OpenFDTD program developed usin
 The results of performance evaluation using Intel's Tiber Cluster are shown in Figure 1.1.
 
 ![](./ofdtd_res1.png?raw=true)
-<div style="text-align: center;">Fig 1.1 Benchmark elapsed time comparison</div>
-
+<div align="center">Fig 1.1 Benchmark elapsed time comparison</div>
+<br>
 The execution times for solving five benchmarks (benchmark100 to benchmark500) included in the data/benchmark directory of the original package were measured on Intel GPUs, MAX1100 and MAX1550. The results, SYCL1100 and SYCL1550, are compared with SYCL_O from the previous report. It is observed that similar performance levels as the previous results are achieved.
 
 [1]: Mitsuru Ikei, "Examination of GPU Offloading for the FDTD Electromagnetic Field Simulator Using SYCL," IPSJ SIG Technical Report, 2023-HPC-188, 15, pp. 1-9, 2023-03-09, ISSN 2188-8841
